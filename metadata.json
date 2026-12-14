@@ -1,0 +1,6 @@
+{
+  "name": "Bushido 武士道 — Catalog of Katanas & Knives",
+  "description": "Elite catalog of katanas, tactical knives, machetes and kukris with advanced search and filtering by blade length, steel grade and grind type.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
